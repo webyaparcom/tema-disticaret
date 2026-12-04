@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "view_agenda",
@@ -2005,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3733,7 +3734,7 @@
       "name": "Değer Dev İkon — dönen halkalı büyük ikon daireleri",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3851,7 +3852,7 @@
       "name": "Değer Dev İkon — dönen halkalı büyük ikon daireleri",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4152,7 +4153,7 @@
       "local": "body",
       "desing": {
         "img": "disticaret-depo.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Pazar Köprüsü",
           "en": "Pazar Köprüsü",
@@ -4315,6 +4316,29 @@
           "tr": "{i} / {n}",
           "en": "{i} / {n}",
           "ar": "{i} من {n}"
+        },
+        "cats": [
+          {
+            "id": "urun",
+            "name": {
+              "tr": "Ürünler",
+              "en": "Products",
+              "ar": "المنتجات"
+            }
+          },
+          {
+            "id": "lojistik",
+            "name": {
+              "tr": "Depo ve liman",
+              "en": "Warehouse and port",
+              "ar": "المستودع والميناء"
+            }
+          }
+        ],
+        "columns": {
+          "d": 3,
+          "t": 3,
+          "m": 2
         }
       },
       "data": [
@@ -5315,8 +5339,8 @@
     {
       "name": "Sayfa Kapak — iri kapak alanı ve üstüne binen başlık kartı",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
@@ -5416,7 +5440,7 @@
       "name": "Değer Dev İkon — dönen halkalı büyük ikon daireleri",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
